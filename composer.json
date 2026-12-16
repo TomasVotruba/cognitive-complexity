@@ -3,6 +3,7 @@
     "type": "phpstan-extension",
     "description": "PHPStan rules to measure cognitive complexity of your classes and methods",
     "license": "MIT",
+    "abandoned": "symplify/phpstan-rules",
     "require": {
         "php": ">=7.4",
         "phpstan/phpstan": "^2.0",

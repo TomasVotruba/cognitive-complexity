@@ -1,5 +1,17 @@
 # Keep Cognitive Complexity Down
 
+> [!WARNING]
+> **This package is deprecated.** Use [symplify/phpstan-rules](https://github.com/symplify/phpstan-rules) instead.
+>
+> Cognitive complexity is a very generic metric. Optimizing code for a low number can lead to unreadable one-liners, instead of code that is easier to understand. Specific PHPStan rules that point to an exact problem give you better results.
+
+```bash
+composer remove tomasvotruba/cognitive-complexity --dev
+composer require symplify/phpstan-rules --dev
+```
+
+Then remove the `cognitive_complexity` section from your `phpstan.neon`.
+
 <br>
 
 Cognitive complexity tells how difficult code is for a reader to understand. This package adds PHPStan rules that report classes and methods that got too complex.
